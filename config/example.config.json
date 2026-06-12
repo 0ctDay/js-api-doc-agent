@@ -1,0 +1,62 @@
+{
+  "target_url": "https://example.com",
+  "output_dir": "workspace/raw",
+  "auth": {
+    "enabled": false,
+    "type": "storageState",
+    "storageState": "",
+    "cookies": [],
+    "headers": {}
+  },
+  "crawl": {
+    "max_pages": 100,
+    "crawl_depth": 3,
+    "same_origin_only": true,
+    "headless": false,
+    "timeout": 60000,
+    "save_screenshot": true,
+    "dangerous_keywords": [
+      "删除",
+      "提交",
+      "保存",
+      "确认",
+      "支付",
+      "注销",
+      "重置",
+      "下线",
+      "停用",
+      "发布",
+      "审批",
+      "delete",
+      "submit",
+      "save",
+      "confirm",
+      "logout",
+      "reset",
+      "disable",
+      "publish",
+      "approve"
+    ]
+  },
+  "external_js": {
+    "enabled": true,
+    "max_depth": 3,
+    "max_files": 50,
+    "allowed_domains": [],
+    "blocked_domains": [
+      "google.com",
+      "facebook.com",
+      "twitter.com"
+    ],
+    "file_extensions": [".js", ".mjs", ".cjs"],
+    "timeout": 30000,
+    "retry": 2
+  },
+  "output": {
+    "openapi_version": "3.0.3",
+    "generate_markdown": true,
+    "generate_json": true,
+    "generate_openapi": true,
+    "include_examples": true
+  }
+}

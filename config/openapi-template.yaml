@@ -1,0 +1,38 @@
+openapi: 3.0.3
+info:
+  title: Recovered API
+  description: |
+    通过 JS API Doc Agent 自动分析生成的 API 文档。
+  version: 1.0.0
+servers: []
+tags: []
+paths: {}
+components:
+  schemas:
+    BaseResponse:
+      type: object
+      properties:
+        success:
+          type: boolean
+          description: 是否成功
+        code:
+          type: integer
+          description: 状态码
+        msg:
+          type: string
+          description: 提示信息
+        message:
+          type: string
+          description: 提示信息
+        data:
+          type: object
+          description: 响应数据
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: session

@@ -1,0 +1,23 @@
+{
+  "name": "js-api-doc-agent",
+  "version": "0.1.0",
+  "description": "LLM Skill driven SPA JavaScript API documentation restoration toolkit",
+  "type": "module",
+  "scripts": {
+    "crawl": "node tools/playwright-crawler.js",
+    "crawl:external": "node tools/external-js-analyzer.js",
+    "classify": "node tools/js-classifier.js",
+    "chunk": "node tools/chunker.js",
+    "generate:openapi": "node tools/openapi-generator.js",
+    "validate:openapi": "node tools/openapi-validator.js",
+    "demo": "node tools/playwright-crawler.js --config config/example.config.json",
+    "install:browsers": "playwright install chromium",
+    "setup": "npm install && npm run install:browsers",
+    "validate": "node --check tools/playwright-crawler.js && node --check tools/js-classifier.js && node --check tools/chunker.js && node --check tools/external-js-analyzer.js && node --check tools/openapi-generator.js && node --check tools/openapi-validator.js"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0",
+    "minimist": "^1.2.8"
+  },
+  "devDependencies": {}
+}
